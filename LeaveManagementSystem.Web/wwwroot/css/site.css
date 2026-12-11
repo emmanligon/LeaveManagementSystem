@@ -19,6 +19,111 @@ html {
 
 body {
   margin-bottom: 60px;
+  background: #f7f9fc;
+}
+
+.privacy-page {
+  padding: 1rem 0 2rem;
+}
+
+.privacy-hero {
+  padding: clamp(2rem, 5vw, 4rem);
+  color: #fff;
+  background: linear-gradient(135deg, #1765d2 0%, #0a4c9b 100%);
+  box-shadow: 0 1rem 2.5rem rgba(27, 83, 150, 0.16);
+}
+
+.privacy-kicker {
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  opacity: 0.82;
+}
+
+.privacy-date {
+  display: inline-block;
+  padding: 0.65rem 0.9rem;
+  border: 1px solid rgba(255, 255, 255, 0.32);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.1);
+  font-size: 0.875rem;
+}
+
+.privacy-section {
+  border-radius: 1rem;
+}
+
+.privacy-section h2,
+.privacy-summary h2 {
+  color: #17365d;
+}
+
+.privacy-list {
+  padding-left: 1.25rem;
+}
+
+.privacy-list li {
+  margin-bottom: 0.75rem;
+  color: #5c6675;
+}
+
+.privacy-list li:last-child {
+  margin-bottom: 0;
+}
+
+.privacy-detail {
+  height: 100%;
+  padding: 1rem;
+  border: 1px solid #e8edf4;
+  border-radius: 0.75rem;
+  background: #fafcff;
+}
+
+.privacy-detail strong,
+.privacy-detail span {
+  display: block;
+}
+
+.privacy-detail strong {
+  margin-bottom: 0.35rem;
+  color: #17365d;
+}
+
+.privacy-detail span {
+  color: #5c6675;
+  font-size: 0.9rem;
+}
+
+.privacy-summary {
+  top: 1.5rem;
+  border-radius: 1rem;
+}
+
+.privacy-summary-item {
+  display: grid;
+  grid-template-columns: 2.5rem 1fr;
+  gap: 0.75rem;
+  align-items: start;
+  margin-bottom: 1rem;
+}
+
+.privacy-summary-item p {
+  margin: 0.25rem 0 0;
+  color: #6c757d;
+  font-size: 0.875rem;
+}
+
+.privacy-icon {
+  display: inline-grid;
+  width: 2.25rem;
+  height: 2.25rem;
+  place-items: center;
+  border-radius: 50%;
+  color: #1765d2;
+  background: #eaf2ff;
+  font-size: 0.75rem;
+  font-weight: 800;
 }
 
 .form-floating > .form-control-plaintext::placeholder, .form-floating > .form-control::placeholder {
@@ -28,4 +133,137 @@ body {
 
 .form-floating > .form-control-plaintext:focus::placeholder, .form-floating > .form-control:focus::placeholder {
   text-align: start;
+}
+
+.pricing-page {
+  padding: 1.5rem 0 3rem;
+}
+
+.pricing-hero {
+  max-width: 760px;
+  margin: 0 auto 2.5rem;
+  text-align: center;
+}
+
+.pricing-eyebrow {
+  display: inline-block;
+  padding: 0.4rem 0.8rem;
+  border: 1px solid #dce8f8;
+  border-radius: 999px;
+  color: #1765d2;
+  background: #edf4ff;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.pricing-hero h1 {
+  color: #17365d;
+  letter-spacing: -0.04em;
+}
+
+.pricing-hero p {
+  max-width: 620px;
+  margin: 0 auto;
+  color: #667387;
+}
+
+.pricing-card {
+  position: relative;
+  height: 100%;
+  border: 1px solid #e5eaf1;
+  border-radius: 1rem;
+  background: #fff;
+  box-shadow: 0 0.75rem 2rem rgba(23, 54, 93, 0.06);
+  transition: transform 160ms ease, box-shadow 160ms ease;
+}
+
+.pricing-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 1rem 2.5rem rgba(23, 54, 93, 0.12);
+}
+
+.pricing-card-featured {
+  border: 2px solid #1765d2;
+  box-shadow: 0 1rem 2.5rem rgba(23, 101, 210, 0.14);
+}
+
+.pricing-badge {
+  position: absolute;
+  top: -0.85rem;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 0.35rem 0.8rem;
+  border-radius: 999px;
+  color: #fff;
+  background: #1765d2;
+  font-size: 0.75rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.pricing-card h2 {
+  color: #17365d;
+}
+
+.pricing-price {
+  color: #17365d;
+  font-size: 2.75rem;
+  font-weight: 750;
+  letter-spacing: -0.05em;
+  line-height: 1;
+}
+
+.pricing-period {
+  min-height: 1.5rem;
+  color: #778397;
+  font-size: 0.875rem;
+}
+
+.pricing-features {
+  display: grid;
+  gap: 0.85rem;
+  margin: 1.75rem 0;
+  padding: 1.5rem 0 0;
+  border-top: 1px solid #edf0f4;
+  list-style: none;
+}
+
+.pricing-features li {
+  display: flex;
+  gap: 0.65rem;
+  align-items: flex-start;
+  color: #4f5d70;
+  font-size: 0.925rem;
+}
+
+.pricing-check {
+  flex: 0 0 auto;
+  display: inline-grid;
+  width: 1.25rem;
+  height: 1.25rem;
+  place-items: center;
+  border-radius: 50%;
+  color: #1765d2;
+  background: #edf4ff;
+  font-size: 0.8rem;
+  font-weight: 800;
+}
+
+.pricing-note {
+  margin: 2rem auto 0;
+  color: #778397;
+  font-size: 0.875rem;
+  text-align: center;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pricing-card {
+    transition: none;
+  }
+
+  .pricing-card:hover {
+    transform: none;
+  }
 }

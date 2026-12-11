@@ -1,0 +1,54 @@
+@model IReadOnlyList<LeaveManagementSystem.Web.Models.PricingTier>
+
+@{
+    ViewData["Title"] = "Pricing";
+}
+
+<div class="pricing-page">
+    <header class="pricing-hero">
+        <span class="pricing-eyebrow mb-3">Straightforward plans</span>
+        <h1 class="display-4 fw-bold mt-3 mb-3">A better way to manage time off.</h1>
+        <p class="lead">
+            Find the right fit for your team. Start free, then upgrade when you need more ways to stay organized.
+        </p>
+    </header>
+
+    <section aria-label="Service tiers">
+        <div class="row g-4 align-items-stretch">
+            @foreach (var tier in Model)
+            {
+                <div class="col-12 col-md-6 col-lg-4">
+                    <article class="pricing-card @(tier.IsFeatured ? "pricing-card-featured" : "") p-4 p-lg-4">
+                        @if (tier.IsFeatured)
+                        {
+                            <span class="pricing-badge">Most popular</span>
+                        }
+
+                        <h2 class="h4 fw-bold mb-2">@tier.Name</h2>
+                        <p class="text-secondary mb-4">@tier.Description</p>
+
+                        <div class="pricing-price">@tier.Price</div>
+                        <p class="pricing-period mt-2 mb-0">@tier.BillingPeriod</p>
+
+                        <a class="btn @(tier.IsFeatured ? "btn-primary" : "btn-outline-primary") w-100 mt-4"
+                           asp-area="Identity" asp-page="/Account/Register">
+                            @tier.CallToAction
+                        </a>
+
+                        <ul class="pricing-features mb-0">
+                            @foreach (var feature in tier.Features)
+                            {
+                                <li>
+                                    <span class="pricing-check" aria-hidden="true">&#10003;</span>
+                                    <span>@feature</span>
+                                </li>
+                            }
+                        </ul>
+                    </article>
+                </div>
+            }
+        </div>
+    </section>
+
+    <p class="pricing-note">No credit card required to get started. You can change plans as your team grows.</p>
+</div>
